@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title data-i18n="title_home">Home — Todo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="flex-left">
+        <strong id="whoami">Hello</strong>
+        <span class="badge" id="count-badge">0</span>
+      </div>
+      <div class="flex-right">
+        <button id="lang-toggle" class="btn-outline small">AR</button>
+        <button id="logout" class="btn-outline" data-i18n="logout">Logout</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2 data-i18n="your_todos">Your To-Dos</h2>
+      <form id="create-form" class="add-row">
+        <input type="text" name="title" data-i18n-placeholder="ph_add_task" placeholder="Add a new task..." />
+        <button type="submit" class="btn" data-i18n="add">Add</button>
+      </form>
+
+      <ul id="todo-list" class="list"></ul>
+    </section>
+  </main>
+
+  <script src="./js/script.js"></script>
+  <script>
+    App.initHomePage();
+  </script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title data-i18n="title_login">Login</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <strong data-i18n="app_name">Todo App</strong>
+      <button id="lang-toggle" class="btn-outline small">AR</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 data-i18n="login_h1">Login</h1>
+
+    <form id="login-form" class="card">
+      <label>
+        <span data-i18n="login_email_label">Email</span>
+        <input type="email" name="login" data-i18n-placeholder="ph_email" placeholder="email@example.com" required />
+      </label>
+
+      <label>
+        <span data-i18n="login_password_label">Password</span>
+        <input type="password" name="password" data-i18n-placeholder="ph_password" placeholder="••••••••" required />
+      </label>
+
+      <p id="login-error" class="error"></p>
+
+      <button type="submit" class="btn" data-i18n="btn_login">Login</button>
+    </form>
+
+    <p class="muted">
+      <span data-i18n="no_account">Don't have an account?</span>
+      <a href="./register.html" data-i18n="create_one">Create one</a>
+    </p>
+  </main>
+
+  <script src="./js/script.js"></script>
+  <script>
+    App.initLoginPage();
+  </script>
+</body>
+</html>

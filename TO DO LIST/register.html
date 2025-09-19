@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title data-i18n="title_register">Register</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <strong data-i18n="app_name">Todo App</strong>
+      <button id="lang-toggle" class="btn-outline small">AR</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 data-i18n="register_h1">Create Account</h1>
+
+    <form id="register-form" class="card">
+      <div class="grid">
+        <label>
+          <span data-i18n="first_name">First name</span>
+          <input type="text" name="firstName" data-i18n-placeholder="ph_first" placeholder="Yassen" required />
+        </label>
+        <label>
+          <span data-i18n="last_name">Last name</span>
+          <input type="text" name="lastName" data-i18n-placeholder="ph_last" placeholder="Khattab" required />
+        </label>
+      </div>
+
+      <label>
+        <span data-i18n="email">Email</span>
+        <input type="email" name="email" data-i18n-placeholder="ph_email" placeholder="email@example.com" required />
+      </label>
+
+      <label>
+        <span data-i18n="password">Password</span>
+        <input type="password" name="password" data-i18n-placeholder="ph_password" placeholder="••••••••" required />
+      </label>
+
+      <label>
+        <span data-i18n="confirm_password">Confirm password</span>
+        <input type="password" name="confirm" data-i18n-placeholder="ph_confirm" placeholder="••••••••" required />
+      </label>
+
+      <p id="register-error" class="error"></p>
+
+      <button type="submit" class="btn" data-i18n="btn_create">Create account</button>
+    </form>
+
+    <p class="muted">
+      <span data-i18n="have_account">Already have an account?</span>
+      <a href="./login.html" data-i18n="login">Login</a>
+    </p>
+  </main>
+
+  <script src="./js/script.js"></script>
+  <script>
+    App.initRegisterPage();
+  </script>
+</body>
+</html>
